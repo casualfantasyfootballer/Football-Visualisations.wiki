@@ -1,6 +1,7 @@
-Welcome to the Football-Visualisations wiki!
+StatsBomb Euro 2022 Territory Plot
+Using the file: Euro22_who_controlled_territory
 
-Euro22_who_controlled_territory
+![PUT NAME OF FILE HERE](https://user-images.githubusercontent.com/93382617/196693834-768772d6-3a49-4c9c-bee7-ed8be9fdee2f.jpg)
 
 # Fantasy Premier League Player Shot & Assisted Shots Maps
 Using the files: generate_player_shot_data & player_shots_assists
